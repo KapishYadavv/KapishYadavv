@@ -1,6 +1,6 @@
 # Kapish
 
-Building at the intersection of markets and systems. Founder of [Velmor](https://velmor.cloud).
+Building at the intersection of tech and markets
 
 ### Now
 
