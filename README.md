@@ -9,8 +9,8 @@ Building at the intersection of tech and markets
 
 ### Built
 
-- A full game built in 7 days in GoDot. [See here](https://kapishh.fun/projects/black-tuesday)
-- [my personal website](https://kapishh.fun/) 
+- A full game built in 7 days in GoDot. [See here](https://www.kapishh.in/projects/black-tuesday)
+- [my personal website](https://www.kapishh.in/) 
 - **Options tooling**: volatility surfaces and an IV/HV screener.
 
 ### Background
@@ -25,4 +25,4 @@ Python · C · C++ · PostgreSQL · Linux
 
 ---
 
-[velmor.cloud](https://velmor.cloud) · [LinkedIn](https://linkedin.com/in/kapish-yadav) · [X](https://x.com/kapishvc) · [YouTube](https://www.youtube.com/c/kapishvc)
+[velmor.cloud](https://velmor.cloud) · [LinkedIn](https://linkedin.com/in/kapish-yadav) · [YouTube](https://www.youtube.com/c/kapishvc)
